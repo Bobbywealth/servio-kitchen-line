@@ -2,7 +2,7 @@
 //  Servio Kitchen Line — Service Worker (PWA Offline Support)
 // ═══════════════════════════════════════════════════════════════════════════════
 
-const CACHE_NAME = "servio-kitchen-line-v9-native";
+const CACHE_NAME = "servio-kitchen-line-v10-native";
 const STATIC_ASSETS = [
   "/",
   "/index.html",
