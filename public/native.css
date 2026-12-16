@@ -1554,3 +1554,9 @@ main {
   outline: 3px solid var(--accent);
   outline-offset: 3px;
 }
+
+/* Keep recipe actions clear of the floating navigation. */
+.editor-view .editor-actions { position:sticky; bottom:calc(92px + env(safe-area-inset-bottom, 0px)); z-index:5; background:var(--bg); padding:8px 0; border-top:1px solid var(--border); }
+.editor-view :is(input,textarea,select) { scroll-margin-bottom:190px; }
+@media (max-width:540px) { .editor-view .editor-actions { gap:4px; } .editor-view .editor-actions button { padding:0 6px; font-size:13px; } }
+@media (max-height:480px) { .timer-drawer { overflow-y:auto; overscroll-behavior:contain; } .timer-drawer .timer-list { flex:none; overflow:visible; } .timer-drawer .timer-header { position:sticky; top:0; background:var(--surface); z-index:2; } }
